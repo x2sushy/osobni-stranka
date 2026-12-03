@@ -9,6 +9,7 @@
   --accent-contrast: #ffffff;
   --focus-ring: #0f4c81;
   --radius: 0.75rem;
+  color-scheme: light dark;
 }
 
 *,
@@ -99,12 +100,25 @@ footer {
   margin: 1rem 0 0;
   display: flex;
   flex-wrap: wrap;
-  gap: 0.5rem 1.25rem;
+  gap: 0.5rem 0.75rem;
 }
 
 .site-header nav a {
   display: inline-block;
-  padding-block: 0.25rem;
+  padding: 0.3rem 0.75rem;
+  border: 0.0625rem solid var(--border);
+  border-radius: 0.5rem;
+  background-color: var(--surface);
+  color: var(--text);
+  text-decoration: none;
+  font-size: 0.9375rem;
+  line-height: 1.4;
+}
+
+.site-header nav a:hover {
+  background-color: var(--surface-alt);
+  border-color: var(--accent);
+  color: var(--accent);
 }
 
 main {
@@ -224,7 +238,15 @@ footer {
 
 @media (prefers-color-scheme: dark) {
   :root {
-    /* TODO */
+    --bg: #0f131a;
+    --surface: #171c26;
+    --surface-alt: #202736;
+    --text: #f3f6fa;
+    --muted: #cbd5e1;
+    --border: #475569;
+    --accent: #7dd3fc;
+    --accent-contrast: #082f49;
+    --focus-ring: #bae6fd;
   }
 }
 
