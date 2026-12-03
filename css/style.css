@@ -251,7 +251,44 @@ footer {
 }
 
 @media (prefers-contrast: more) {
-  /* TODO */
+  :root {
+    --bg: #ffffff;
+    --surface: #ffffff;
+    --surface-alt: #ffffff;
+    --text: #000000;
+    --muted: #000000;
+    --border: #000000;
+    --accent: #0000ee;
+    --accent-contrast: #ffffff;
+    --focus-ring: #000000;
+  }
+
+  body,
+  .card,
+  .site-header nav a,
+  th,
+  td,
+  a {
+    background-image: none;
+  }
+
+  .card,
+  .site-header nav a,
+  th,
+  td,
+  footer {
+    border-width: 0.125rem;
+  }
+
+  a {
+    text-decoration: underline;
+    font-weight: 700;
+  }
+
+  :focus-visible {
+    outline: 0.25rem solid var(--focus-ring);
+    outline-offset: 0.125rem;
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {
