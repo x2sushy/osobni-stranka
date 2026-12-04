@@ -322,8 +322,7 @@ a,
   .card,
   .site-header nav a,
   table,
-  thead th,
-  .skip-link {
+  thead th {
     backdrop-filter: none;
     background-color: var(--surface);
   }
