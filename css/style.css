@@ -319,7 +319,17 @@ a,
 }
 
 @media (prefers-reduced-transparency: reduce) {
-  /* TODO */
+  .card,
+  .site-header nav a,
+  table,
+  thead th {
+    backdrop-filter: none;
+    background-color: var(--surface);
+  }
+
+  thead th {
+    background-color: var(--surface-alt);
+  }
 }
 
 @media (forced-colors: active) {
