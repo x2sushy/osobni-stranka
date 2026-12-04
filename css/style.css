@@ -333,5 +333,29 @@ a,
 }
 
 @media (forced-colors: active) {
-  /* TODO */
+  .card,
+  .site-header nav a,
+  th,
+  td,
+  footer {
+    border: 0.125rem solid CanvasText;
+    background-color: Canvas;
+    color: CanvasText;
+  }
+
+  a,
+  .site-header nav a {
+    color: LinkText;
+  }
+
+  .skip-link {
+    border: 0.125rem solid CanvasText;
+    background-color: Canvas;
+    color: LinkText;
+  }
+
+  :focus-visible {
+    outline: 0.1875rem solid Highlight;
+    outline-offset: 0.125rem;
+  }
 }
