@@ -36,18 +36,21 @@ h1 {
   margin: 0 0 0.25rem;
   font-size: 2rem;
   line-height: 1.2;
+  color: var(--text);
 }
 
 h2 {
   margin: 0 0 0.75rem;
   font-size: 1.5rem;
   line-height: 1.3;
+  color: var(--text);
 }
 
 h3 {
   margin: 0 0 0.5rem;
   font-size: 1.15rem;
   line-height: 1.35;
+  color: var(--text);
 }
 
 p {
@@ -357,5 +360,41 @@ a,
   :focus-visible {
     outline: 0.1875rem solid Highlight;
     outline-offset: 0.125rem;
+  }
+}
+
+@media (prefers-color-scheme: dark) and (prefers-contrast: more) {
+  :root {
+    --bg: #000000;
+    --surface: #000000;
+    --surface-alt: #000000;
+    --text: #ffffff;
+    --muted: #ffffff;
+    --border: #ffffff;
+    --accent: #ffff00;
+    --accent-contrast: #000000;
+    --focus-ring: #ffffff;
+  }
+
+  body,
+  .card,
+  .site-header nav a,
+  th,
+  td,
+  a {
+    background-image: none;
+  }
+
+  .card,
+  .site-header nav a,
+  th,
+  td,
+  footer {
+    border-width: 0.125rem;
+  }
+
+  a {
+    text-decoration: underline;
+    font-weight: 700;
   }
 }
