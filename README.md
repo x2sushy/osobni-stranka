@@ -4,7 +4,7 @@ Osobní stránka s responzivním rozvržením a přístupností podle standardu 
 
 ## Nasazená verze
 
-Web je dostupný na GitHub Pages: **https://x2sushy.github.io/<nazev-repozitare>/**
+Web je dostupný na GitHub Pages: **https://x2sushy.github.io/osobni-stranka/**
 
 ## Použitá media rules
 
