@@ -12,7 +12,7 @@
 
 | Problém | Jak jsem ho našel | Oprava (commit) | Kritérium WCAG |
 | --- | --- | --- | --- |
-| Samostatné odkazy v kartách projektů a kontaktech měly výšku klikací plochy pod 24 px | Ruční kontrola pravidel WCAG 2.2 | `HASH_1` | 2.5.8 |
+| Samostatné odkazy v kartách projektů a kontaktech měly výšku klikací plochy pod 24 px | Ruční kontrola pravidel WCAG 2.2 | cde8844 | 2.5.8 |
 | Anglické názvy projektů a her neměly atribut `lang="en"` | Test čtečkou obrazovky a ruční kontrola HTML | `HASH_2` | 3.1.2 |
 | Odkaz na GitHub v kontaktech měl nejednoznačný text `x2sushy` | Ruční kontrola srozumitelnosti odkazů | `HASH_3` | 2.4.4 |
 
@@ -76,7 +76,7 @@
 | 2.5.3 | Label in Name | A | Splněno | Viditelný text všech odkazů se plně shoduje s jejich přístupným názvem. |
 | 2.5.4 | Motion Actuation | A | Nevztahuje se | Stránka nevyužívá ovládání pohybem ani nakláněním zařízení. |
 | 2.5.7 | Dragging Movements | AA | Nevztahuje se | Na stránce není žádná funkce založená na přetahování prvků. |
-| 2.5.8 | Target Size (Minimum) | AA | Nesplněno | Samostatné odkazy v kartách a kontaktech nemají klikací plochu alespoň `24 × 24 px`. |
+| 2.5.8 | Target Size (Minimum) | AA | Splněno | Samostatné odkazy v kartách a kontaktech nemají klikací plochu alespoň `24 × 24 px`. |
 
 ### 3 Understandable (srozumitelnost)
 
