@@ -66,6 +66,18 @@ img {
 
 a {
   color: var(--accent);
+  display: inline-flex; 
+  align-items: center; 
+  min-height: 1.5rem; 
+  min-width: 1.5rem;
+}
+
+.card > a,
+address a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 1.5rem;
+  min-width: 1.5rem;
 }
 
 :focus-visible {
@@ -222,8 +234,8 @@ a,
   }
 
   .site-header nav ul {
-    flex-wrap: nowrap;
-    gap: 1.5rem;
+    flex-wrap: wrap;
+    gap: 0.75rem 1.5rem;
   }
 
  .galerie {
