@@ -234,8 +234,8 @@ a,
   }
 
   .site-header nav ul {
-    flex-wrap: nowrap;
-    gap: 1.5rem;
+    flex-wrap: wrap;
+    gap: 0.75rem 1.5rem;
   }
 
  .galerie {
