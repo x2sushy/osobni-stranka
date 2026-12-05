@@ -13,7 +13,7 @@
 | Problém | Jak jsem ho našel | Oprava (commit) | Kritérium WCAG |
 | --- | --- | --- | --- |
 | Samostatné odkazy v kartách projektů a kontaktech měly výšku klikací plochy pod 24 px | Ruční kontrola pravidel WCAG 2.2 | cde8844 | 2.5.8 |
-| Anglické názvy projektů a her neměly atribut `lang="en"` | Test čtečkou obrazovky a ruční kontrola HTML | `HASH_2` | 3.1.2 |
+| Anglické názvy projektů a her neměly atribut `lang="en"` | Test čtečkou obrazovky a ruční kontrola HTML | a37b865 | 3.1.2 |
 | Odkaz na GitHub v kontaktech měl nejednoznačný text `x2sushy` | Ruční kontrola srozumitelnosti odkazů | `HASH_3` | 2.4.4 |
 
 ## Test media rules
@@ -76,14 +76,14 @@
 | 2.5.3 | Label in Name | A | Splněno | Viditelný text všech odkazů se plně shoduje s jejich přístupným názvem. |
 | 2.5.4 | Motion Actuation | A | Nevztahuje se | Stránka nevyužívá ovládání pohybem ani nakláněním zařízení. |
 | 2.5.7 | Dragging Movements | AA | Nevztahuje se | Na stránce není žádná funkce založená na přetahování prvků. |
-| 2.5.8 | Target Size (Minimum) | AA | Splněno | Samostatné odkazy v kartách a kontaktech nemají klikací plochu alespoň `24 × 24 px`. |
+| 2.5.8 | Target Size (Minimum) | AA | Splněno | Samostatné odkazy v kartách a kontaktech mají klikací plochu alespoň `24 × 24 px`. |
 
 ### 3 Understandable (srozumitelnost)
 
 | Kritérium | Název | Úroveň | Stav | Kde a jak / proč ne |
 | --- | --- | --- | --- | --- |
 | 3.1.1 | Language of Page | A | Splněno | Kořenový element `<html>` má nastavený atribut `lang="cs"`. |
-| 3.1.2 | Language of Parts | AA | Nesplněno | Cizojazyčné názvy projektů a technologií v textu nejsou označeny atributem `lang="en"`. |
+| 3.1.2 | Language of Parts | AA | Splněno | Cizojazyčné názvy projektů a technologií v textu jsou označeny atributem `lang="en"`. |
 | 3.2.1 | On Focus | A | Splněno | Zaměření jakéhokoli odkazu klávesou `Tab` nezpůsobí přesměrování ani neočekávanou změnu kontextu. |
 | 3.2.2 | On Input | A | Nevztahuje se | Na stránce nejsou žádné formulářové prvky měnící nastavení nebo kontext. |
 | 3.2.3 | Consistent Navigation | AA | Nevztahuje se | Jde o jednostránkový web s jedinou hlavní navigací v hlavičce. |
