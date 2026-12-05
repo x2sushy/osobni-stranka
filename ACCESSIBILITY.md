@@ -14,7 +14,7 @@
 | --- | --- | --- | --- |
 | Samostatné odkazy v kartách projektů a kontaktech měly výšku klikací plochy pod 24 px | Ruční kontrola pravidel WCAG 2.2 | cde8844 | 2.5.8 |
 | Anglické názvy projektů a her neměly atribut `lang="en"` | Test čtečkou obrazovky a ruční kontrola HTML | a37b865 | 3.1.2 |
-| Odkaz na GitHub v kontaktech měl nejednoznačný text `x2sushy` | Ruční kontrola srozumitelnosti odkazů | `HASH_3` | 2.4.4 |
+| Odkaz na GitHub v kontaktech měl nejednoznačný text `x2sushy` | Ruční kontrola srozumitelnosti odkazů | abca963 | 2.4.4 |
 
 ## Test media rules
 
@@ -66,7 +66,7 @@
 | 2.4.1 | Bypass Blocks | A | Splněno | Na začátku `body` je odkaz `<a class="skip-link" href="#obsah">Přejít na obsah</a>` pro přeskočení navigace. |
 | 2.4.2 | Page Titled | A | Splněno | Stránka má výstižný titulek. |
 | 2.4.3 | Focus Order | A | Splněno | Pořadí fokusu klávesou `Tab` postupuje logicky od skip-linku přes navigaci po sekce hlavního obsahu. |
-| 2.4.4 | Link Purpose (In Context) | A | Nesplněno | Odkaz na GitHub nemá plně jasný popisek. |
+| 2.4.4 | Link Purpose (In Context) | A | Splněno | Všechny odkazy mají jasný popisek. |
 | 2.4.5 | Multiple Ways | AA | Nevztahuje se | Jde o jednostránkovou prezentaci (single-page), nikoli web složený z více samostatných stránek. |
 | 2.4.6 | Headings and Labels | AA | Splněno | Všechny sekce i projekty mají jasné a popisné nadpisy. |
 | 2.4.7 | Focus Visible | AA | Splněno | V `css/style.css` je definován výrazný rámeček `:focus-visible`. |
