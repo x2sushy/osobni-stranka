@@ -46,7 +46,7 @@
 | 1.4.1 | Use of Color | A | Splněno | Odkazy jsou odlišeny nejen barvou, ale i umístěním v tlačítkách/kontextu. |
 | 1.4.2 | Audio Control | A | Nevztahuje se | Na stránce se automaticky nepřehrává žádný zvuk. |
 | 1.4.3 | Contrast (Minimum) | AA | Splněno | Kontrast textu vůči pozadí přesahuje 4,5 : 1 ve světlém i tmavém režimu (ověřeno nástroji Lighthouse a WAVE). |
-| 1.4.4 | Resize Text | AA | Nesplněno | Při zvětšení textu na 200 % dochází ke přetékání obsahu. |
+| 1.4.4 | Resize Text | AA | Splněno | Při zvětšení textu na 200 % nedochází ke přetékání obsahu. |
 | 1.4.5 | Images of Text | AA | Splněno | Veškerý text je zapsán přímo v HTML; obrázky obsahují pouze fotografie koček a náhledy her. |
 | 1.4.10 | Reflow | AA | Splněno | Při šířce `320 px` (ekvivalent 400% zoom) se obsah přeskupí do jednoho sloupce bez vodorovného posuvníku. |
 | 1.4.11 | Non-text Contrast | AA | Splněno | Ohraničení karet, tlačítek navigace, buněk tabulky i indikátor fokusu mají kontrast alespoň 3 : 1. |
