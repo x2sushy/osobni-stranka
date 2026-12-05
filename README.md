@@ -1,3 +1,11 @@
+# David Kopáček – osobní stránka
+
+Osobní stránka s responzivním rozvržením a přístupností podle standardu WCAG 2.2 (úroveň A a AA).
+
+## Nasazená verze
+
+Web je dostupný na GitHub Pages: **https://x2sushy.github.io/<nazev-repozitare>/**
+
 ## Použitá media rules
 
 | Media rule | Podmínka | Co mění na stránce |
